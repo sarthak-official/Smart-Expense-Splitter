@@ -3,7 +3,7 @@
 A simple and modern single-page web application that helps friends split expenses easily and calculate settlements automatically.
 
 ## 🚀 Live Demo
-
+https://sarthak-official.github.io/Smart-Expense-Splitter/
 
 ---
 
