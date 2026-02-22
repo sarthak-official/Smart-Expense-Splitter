@@ -54,12 +54,16 @@ This application solves that problem by:
    - Who will receive money
 
 ---
+
+```
 smart-expense-splitter/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
+---
 ## 🎯 Future Improvements
 
 ---
